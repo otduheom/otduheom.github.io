@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: "Popins", sans-serif;
+}
+
+img{
+    width: 100px;
+    border-radius: 50%;
+
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+    background:url("./img/wall.jpg") no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.wrapper{
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(0, 0, 0, .1);
+    backdrop-filter:blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+    margin: 5px;
+}
+
+.aboutme {
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(0, 0, 0, .1);
+    backdrop-filter:blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+    margin: 5px;
+}
+
+.hard{
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(0, 0, 0, .1);
+    backdrop-filter:blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+    margin: 5px;
+}
+
+.hard p{
+    padding: 5px;
+    border-bottom: 1px solid rgba(187, 187, 187, 0.548);
+}
+
+.soft{
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(0, 0, 0, .1);
+    backdrop-filter:blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+    margin: 5px;
+}
+
+.soft p{
+    padding: 5px;
+    border-bottom: 1px solid rgba(187, 187, 187, 0.548);
+}
+
+.mycontacts{
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(0, 0, 0, .1);
+    backdrop-filter:blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+    margin: 5px;
+}
+table {
+    width: auto;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 5px ;
+    padding-right: 80px;
+    border-bottom: 1px solid rgba(187, 187, 187, 0.548);
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    color: #fff;
+}
+a:link, a:visited {
+  color: #ffffff;
+}
